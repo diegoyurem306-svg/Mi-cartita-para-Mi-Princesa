@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 💗</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe0ec, #f5d7ff);
+  color: #743c61;
+}
+.card {
+  background: white;
+  margin: 20px;
+  padding: 30px 20px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #0002;
+}
+.heart {
+  font-size: 75px;
+  animation: latir 1s infinite;
+}
+@keyframes latir {
+  50% { transform: scale(1.2); }
+}
+button {
+  background: #e879aa;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 14px 22px;
+  font-size: 17px;
+}
+#carta { display: none; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">💗</div>
+  <h1>Para ti, mi niña</h1>
+  <p>🌷 Un pequeño detalle hecho con cariño 🌷</p>
+  <button onclick="document.getElementById('carta').style.display='block'; this.style.display='none'">
+    Abrir mi cartita 💌
+  </button>
+  <div id="carta">
+    <h2>Mi niña 💕</h2>
+    <p>
+      Quería hacerte este pequeño detalle porque
+      te amo mucho y eres alguien muy especial
+      para mí. Quiero demostrarte con mis acciones
+      lo importante que eres en mi vida.
+      Gracias por cada momento bonito.
+    </p>
+    <h2>Te amo 💗</h2>
+    🌸🌷🌸
+  </div>
+</div>
+</body>
+</html>
